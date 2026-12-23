@@ -20,4 +20,4 @@ jobs:
         uses: Peaceiris/actions-gh-Pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          pubilsh_dir: ./
+          publish_dir: ./
